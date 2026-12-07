@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3 - Advanced Styling and JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">ApexPlanet Task 3</div>
+    <ul class="nav-links">
+      <li><a href="#carousel-section">Carousel</a></li>
+      <li><a href="#quiz-section">Quiz</a></li>
+      <li><a href="#api-section">API</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <h1>Advanced Styling and JavaScript</h1>
+    <p>Responsive design, interactive quiz, image carousel and API data</p>
+  </header>
+
+  <main>
+
+    <!-- Image Carousel -->
+    <section id="carousel-section">
+      <h2>Image Carousel</h2>
+      <div class="carousel">
+        <img id="carouselImg" src="https://picsum.photos/id/1015/800/400" alt="Carousel image">
+        <button class="arrow left" id="prevBtn" type="button">&#10094;</button>
+        <button class="arrow right" id="nextBtn" type="button">&#10095;</button>
+      </div>
+      <div class="dots" id="dots"></div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz-section">
+      <h2>JavaScript Quiz</h2>
+      <div id="quizBox">
+        <p id="questionCount"></p>
+        <h3 id="questionText"></h3>
+        <div id="options"></div>
+        <p id="feedback"></p>
+        <button id="nextQuestionBtn" class="btn" type="button">Next</button>
+      </div>
+      <div id="resultBox" class="result hidden">
+        <h3>Quiz Finished!</h3>
+        <p id="scoreText"></p>
+        <button id="restartBtn" class="btn" type="button">Restart Quiz</button>
+      </div>
+    </section>
+
+    <!-- API -->
+    <section id="api-section">
+      <h2>Random Joke (from API)</h2>
+      <div class="joke-box">
+        <p id="jokeSetup">Click the button to load a joke.</p>
+        <p id="jokePunchline"></p>
+      </div>
+      <button id="jokeBtn" class="btn" type="button">Get New Joke</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ApexPlanet Internship | Task 3</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

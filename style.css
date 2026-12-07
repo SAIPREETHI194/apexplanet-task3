@@ -1,0 +1,285 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #064b48;
+  padding: 15px 30px;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #8fe3da;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #0b5d5a, #2aa39b);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+/* Main */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: #fff;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #0b5d5a;
+  margin-bottom: 15px;
+}
+
+.btn {
+  background-color: #0b5d5a;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #2aa39b;
+}
+
+.btn:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Carousel */
+.carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carousel img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border: none;
+  font-size: 1.5rem;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.arrow:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+.dots {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  background-color: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: #0b5d5a;
+}
+
+/* Quiz */
+#questionCount {
+  color: #777;
+  margin-bottom: 8px;
+}
+
+#questionText {
+  margin-bottom: 15px;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background-color: #eaf6f5;
+  border: 2px solid #cfe9e6;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+  background-color: #d4eeea;
+}
+
+.option-btn.correct {
+  background-color: #c8f0d2;
+  border-color: #1e8e3e;
+}
+
+.option-btn.wrong {
+  background-color: #f9d0cc;
+  border-color: #d93025;
+}
+
+#feedback {
+  margin: 10px 0;
+  font-weight: bold;
+  min-height: 24px;
+}
+
+.result {
+  text-align: center;
+  padding: 20px;
+}
+
+.result p {
+  font-size: 1.3rem;
+  margin: 12px 0;
+}
+
+/* API */
+.joke-box {
+  background-color: #f1f8f7;
+  border-left: 4px solid #2aa39b;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  min-height: 90px;
+}
+
+#jokeSetup {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+#jokePunchline {
+  margin-top: 8px;
+  color: #0b5d5a;
+}
+
+footer {
+  background-color: #064b48;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .carousel img {
+    height: 280px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 40px 15px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  .carousel img {
+    height: 200px;
+  }
+
+  .arrow {
+    font-size: 1.1rem;
+    padding: 8px 12px;
+  }
+}
